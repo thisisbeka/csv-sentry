@@ -1,0 +1,9 @@
+{
+  "delimiter": ";",
+  "columns": {
+    "order": {"required": true, "unique": true, "pattern": "A-[0-9]{3}"},
+    "placed": {"required": true, "type": "date"},
+    "amount": {"type": "number", "min": 0, "max": 50000, "required": true},
+    "state": {"enum": ["paid", "open", "void"], "required": true}
+  }
+}

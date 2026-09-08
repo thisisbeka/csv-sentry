@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>CSV Sentry</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#e4f6ee" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#269978" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#19463e" letter-spacing="3">DATA  /  VALIDATION</text>
+<text x="51" y="157" font-size="81" font-weight="700" fill="#19463e" letter-spacing="-2">CSV Sentry</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#19463e" letter-spacing="2">PYTHON</text>
+<g transform="translate(752 0)"><rect x="46" y="40" width="45" height="15" rx="4" fill="#19463e" opacity="1"/><rect x="99" y="40" width="106" height="15" rx="4" fill="#19463e" opacity="1"/><rect x="213" y="40" width="75" height="15" rx="4" fill="#19463e" opacity="1"/><rect x="46" y="82" width="45" height="24" rx="4" fill="#269978" opacity="0.25"/><rect x="99" y="82" width="106" height="24" rx="4" fill="#269978" opacity="0.25"/><rect x="213" y="82" width="75" height="24" rx="4" fill="#269978" opacity="0.25"/><rect x="46" y="124" width="45" height="24" rx="4" fill="#269978" opacity="0.32"/><rect x="99" y="124" width="106" height="24" rx="4" fill="#269978" opacity="0.32"/><rect x="213" y="124" width="75" height="24" rx="4" fill="#269978" opacity="0.32"/><rect x="46" y="166" width="45" height="24" rx="4" fill="#269978" opacity="0.39"/><rect x="99" y="166" width="106" height="24" rx="4" fill="#269978" opacity="0.39"/><rect x="213" y="166" width="75" height="24" rx="4" fill="#269978" opacity="0.39"/><rect x="46" y="208" width="45" height="24" rx="4" fill="#269978" opacity="0.46"/><rect x="99" y="208" width="106" height="24" rx="4" fill="#269978" opacity="0.46"/><rect x="213" y="208" width="75" height="24" rx="4" fill="#269978" opacity="0.46"/><circle cx="323" cy="141" r="61" fill="#19463e" opacity="1"/><path d="M294 141L314 161L353 119" fill="none" stroke="#e4f6ee" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g>
+</g></svg>
